@@ -1,0 +1,10 @@
+
+pandas
+python-dotenv
+langchain-core
+langchain-huggingface
+langchain-qdrant
+langchain-groq
+qdrant-client
+sentence-transformers
+torch
